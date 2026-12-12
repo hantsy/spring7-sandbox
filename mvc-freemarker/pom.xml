@@ -363,7 +363,7 @@
                 <plugins>
                     <plugin>
                         <groupId>org.wildfly.plugins</groupId>
-                        <artifactId>wildfly-maven-plugin</artifactId><version>6.2.0.Final</version>
+                        <artifactId>wildfly-maven-plugin</artifactId><version>6.2.1.Final</version>
                         <configuration>
                             <server-config>standalone-full.xml</server-config>
                         </configuration>
