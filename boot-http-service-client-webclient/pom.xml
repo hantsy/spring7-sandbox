@@ -28,7 +28,7 @@
     </scm>
     <properties>
         <java.version>25</java.version>
-        <wiremock-standalone.version>3.13.2</wiremock-standalone.version>
+        <wiremock-standalone.version>3.13.3</wiremock-standalone.version>
     </properties>
     <dependencies>
         <dependency>
