@@ -72,6 +72,7 @@ updates:
       - "/boot-restclient"
       - "/boot-webclient"
       - "/hibernate"
+      - "/hibernate-validator"
       - "/hibernate-jakarta-data"
       - "/jms"
       - "/jms-client"
