@@ -1,0 +1,33 @@
+name: hibernate-validator
+
+on:
+  push:
+    paths:
+      - "hibernate-validator/**"
+      - ".github/workflows/hibernate-validator.yml"
+    branches:
+      - master
+  pull_request:
+    paths:
+      - "hibernate-validator/**"
+      - ".github/workflows/hibernate-validator.yml"
+    types:
+      - opened
+      - synchronize
+      - reopened
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: "temurin"
+          java-version: 25
+          cache: "maven"
+
+      - name: Build with Maven
+        run: mvn -B -q clean package --file hibernate-validator/pom.xml
+        
